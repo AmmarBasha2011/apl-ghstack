@@ -1,20 +1,20 @@
 {
-  "name": "ghstack",
-  "package": "ghstack",
-  "version": "1.0.0",
-  "title": "مكتبة ghstack — مكتبة ghstack للغة APL للغة APL",
-  "description": "مكتبة ghstack للغة APL. كلمات عربية للغة APL تلف حزمة ghstack.",
-  "entry": "ghstack_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ghstack"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ghstack"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ghstack"
+ "name": "ghstack",
+ "package": "ghstack",
+ "version": "1.0.0",
+ "title": "مكتبة ghstack للغة APL",
+ "description": "مكتبة ghstack للغة APL. كلمات عربية للغة APL تلف حزمة ghstack.",
+ "entry": "ghstack_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ghstack"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ghstack"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ghstack"
 }
