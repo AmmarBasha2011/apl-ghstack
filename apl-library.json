@@ -3,7 +3,7 @@
  "package": "ghstack",
  "version": "1.0.0",
  "title": "مكتبة ghstack للغة APL",
- "description": "مكتبة ghstack للغة APL. كلمات عربية للغة APL تلف حزمة ghstack.",
+ "description": "إدارة سلاسل التغييرات على GitHub بأسماء عربية: قراءة الإعدادات ومسارها.",
  "entry": "ghstack_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
